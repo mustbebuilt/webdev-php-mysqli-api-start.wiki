@@ -1,6 +1,6 @@
 # Creating a Simple Film API in PHP
 
-This Wiki contains a step-by-step tutorial instructions to create the PHP file for building a simple API to serve film data in JSON format. We'll assume you have a web server environment with PHP and a MySQL database set up.
+This Wiki contains a tutorial instructions to create the PHP files for building a set of simple API endpoints to serve film data in JSON format. We'll assume you have a web server environment with PHP and a MySQL database set up.
 
 ## Set Up Your Environment
 1. Ensure you have a web server environment with PHP and MySQL installed.
